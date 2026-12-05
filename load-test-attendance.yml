@@ -1,0 +1,15 @@
+config:
+  target: "https://o5d5kar5gl.execute-api.us-east-2.amazonaws.com"
+  phases:
+    - duration: 60
+      arrivalRate: 50
+      name: "Sustained 50 RPS attendance read load"
+  defaults:
+    headers:
+      Content-Type: "application/json"
+
+scenarios:
+  - name: "Retrieve attendance records load test"
+    flow:
+      - get:
+          url: "/attendance?date=2026-12-05"
