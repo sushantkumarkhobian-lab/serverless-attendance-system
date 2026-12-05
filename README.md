@@ -4,7 +4,7 @@ A real-time, contactless attendance management system built using AWS serverless
 
 ## CI/CD pipeline Status
 
-![CI/CD Pipeline](https://github.com/Payal-prog/serverless-attendance-system/actions/workflows/ci-cd.yml/badge.svg)
+![CI/CD Pipeline](https://github.com/sushantkumarkhobian-lab/serverless-attendance-system/actions/workflows/ci-cd.yml/badge.svg)
 
 ## Features
 
