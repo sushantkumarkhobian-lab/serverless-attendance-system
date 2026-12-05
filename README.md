@@ -1,4 +1,4 @@
-# Serverless Attendance System
+# Attendly: A Serverless Attendance System
 
 A real-time, contactless attendance management system built using AWS serverless services and facial recognition. The system allows employees to clock in and out through a webcam, automatically records attendance, identifies absent employees, and provides administrators with attendance records and weekly analytics.
 
