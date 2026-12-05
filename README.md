@@ -2,6 +2,10 @@
 
 A real-time, contactless attendance management system built using AWS serverless services and facial recognition. The system allows employees to clock in and out through a webcam, automatically records attendance, identifies absent employees, and provides administrators with attendance records and weekly analytics.
 
+## CI/CD pipeline Status
+
+![CI/CD Pipeline](https://github.com/Payal-prog/serverless-attendance-system/actions/workflows/ci-cd.yml/badge.svg)
+
 ## Features
 
 - **Facial Recognition:** Detects faces through a webcam and identifies registered employees using AWS Rekognition.
